@@ -1,0 +1,3 @@
+- Update version in `hexemplioLT.modpack`/`hexemplioLT.json`
+- Add new release with correct tag
+- Update daavko.net version via `rclone.exe copy . hexemplioLT21:/www/subdom/freeciv/tilesets/hexemplioLT21 --include "{hexemplioLT.json,hexemplioLT.tilespec,hexemplioLT/**}" --stats-one-line -v` (Fc21 version only, run from git directory)
